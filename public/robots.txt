@@ -1,0 +1,4 @@
+# Preview / Staging default: prevent search engines from indexing draft preview content.
+# Before production launch: replace with Disallow rules only for private paths and add your confirmed Sitemap URL.
+User-agent: *
+Disallow: /
